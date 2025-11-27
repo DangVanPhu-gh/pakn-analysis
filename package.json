@@ -1,0 +1,31 @@
+{
+  "name": "pakn",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^1.20.0",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.1",
+    "exceljs": "^4.4.0",
+    "mongodb": "^6.18.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^5.21.0",
+    "puppeteer": "^24.16.2",
+    "request-promise": "^4.2.6",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/cheerio": "^0.22.35",
+    "@types/node": "^24.1.0",
+    "@types/request-promise": "^4.1.51",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.2"
+  }
+}
